@@ -15,5 +15,5 @@ console.log(mensagem.split(""));
 console.log(mensagem.split("a"));
 
 // UNIR STRINGS com JOIN
-let nome = ["javacriOt", "css", "html"];
-console.log(nome.join(",")); // une com vírgula
+let nome = ["javacript", "css", "html"];
+console.log(nome.join(", ")); // une com vírgula
